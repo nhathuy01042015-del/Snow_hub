@@ -1,0 +1,25 @@
+-- GitHub Source: https://github.com
+local OrionLib = loadstring(game:HttpGet("https://githubusercontent.com"))()
+
+local Window = OrionLib:MakeWindow({
+    Name = "❄️ Snow Hub | Orion Edition", 
+    HidePremium = false, 
+    SaveConfig = true, 
+    ConfigFolder = "SnowHubOrion"
+})
+
+-- Tab chính của Snow Hub
+local MainTab = Window:MakeTab({
+    Name = "Snow Hub Main",
+    Icon = "rbxassetid://4483345998",
+    PremiumOnly = false
+})
+
+MainTab:AddButton({
+    Name = "Kích hoạt Script",
+    Callback = function()
+        print("Snow Hub đã được kích hoạt thành công!")
+    end    
+})
+
+OrionLib:Init()
